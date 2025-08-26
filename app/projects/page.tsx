@@ -27,27 +27,27 @@ const projectCategories = [
 ]
 
 const projects = [
-  // {
-  //   id: 1,
-  //   title: "YieldMax Protocol",
-  //   category: "defi",
-  //   description: "Advanced yield farming protocol with automated compounding and risk management",
-  //   longDescription:
-  //     "A sophisticated DeFi protocol that maximizes yield through automated strategies, featuring multi-token farming, impermanent loss protection, and dynamic rebalancing. Built with security-first approach and gas optimization.",
-  //   image: "/defi-protocol-dashboard.png",
-  //   technologies: ["Solidity", "Hardhat", "OpenZeppelin", "Chainlink", "React", "Web3.js"],
-  //   metrics: {
-  //     tvl: "$50M+",
-  //     users: "15,000+",
-  //     transactions: "500K+",
-  //   },
-  //   links: {
-  //     github: "https://github.com/oleh-lekh/yieldmax-protocol",
-  //     live: "https://yieldmax.defi",
-  //   },
-  //   status: "Live",
-  //   year: "2023",
-  // },
+  {
+    id: 1,
+    title: "Fair launchpad",
+    category: "security",
+    description: "Free token launch and add liquidity by bonding curve with Raydium protocol",
+    longDescription:
+      "Our Launchpad is designed to provide projects and communities with a simple, decentralized, and permissionless way to launch tokens and add liquidity directly on the Solana blockchain using the Raydium protocol.",
+    image: "/launchpad.png",
+    technologies: ["Python", "Solidity", "Slither", "Mythril", "React", "FastAPI"],
+    metrics: {
+      tokens: "1,000K+",
+      volumes: "$5,000K+",
+      users: "5,000+",
+    },
+    links: {
+      github: "https://github.com/John030581/onlyhonk_frontend",
+      live: "https://onlyhonk.fun/",
+    },
+    status: "Live",
+    year: "2025",
+  },
   {
     id: 2,
     title: "CryptoArt Marketplace",
@@ -67,13 +67,13 @@ const projects = [
       live: "https://openall.live/",
     },
     status: "Live",
-    year: "2022",
+    year: "2024",
   },
   {
     id: 3,
-    title: "CrossChain Bridge",
+    title: "Multi CrossChain Bridge",
     category: "defi",
-    description: "Secure bridge connecting Ethereum, Polygon, and BSC, Solana, Arbitrum, Base networks",
+    description: "Secure bridge connecting Ethereum, Polygon, and BSC, Solana, Arbitrum, Base networks by Layerzero and Wormhole protocol",
     longDescription:
       "A trustless cross-chain bridge enabling seamless asset transfers between major EVM and Solana networks. Features include automated relayers, fraud proofs with layerzero and wormhole protocol integration.",
     image: "/bridge.png",
@@ -81,7 +81,7 @@ const projects = [
     metrics: {
       volume: "$100M+",
       transactions: "1M+",
-      chains: "3",
+      chains: "6",
     },
     links: {
       github: "https://github.com/John030581/Honk-bridge-pub",
@@ -92,42 +92,42 @@ const projects = [
   },
   {
     id: 4,
-    title: "Enterprise Blockchain Solution",
-    category: "enterprise",
-    description: "Private blockchain network for supply chain transparency",
+    title: "CrossChain bridge",
+    category: "defi",
+    description: "Transfer assets between Ethereum and Base securely",
     longDescription:
-      "A permissioned blockchain solution for enterprise supply chain management, featuring product tracking, authenticity verification, and compliance reporting. Built for scalability and enterprise integration.",
-    image: "/enterprise-blockchain-dashboard.png",
+      "A robust cross-chain bridge facilitating secure and efficient asset transfers between Ethereum and Base networks. Utilizes advanced cryptographic techniques and decentralized relayers to ensure trustless operations.",
+    image: "/bit-bridge.jpg",
     technologies: ["Hyperledger Fabric", "Node.js", "React", "MongoDB", "Docker"],
     metrics: {
-      companies: "50+",
-      products: "1M+",
-      transactions: "10M+",
+      volume: "$50M+",
+      transactions: "1M+",
+      chains: "2",
     },
     links: {
-      github: "https://github.com/oleh-lekh/enterprise-blockchain",
-      live: "https://supply.enterprise.com",
+      github: "https://github.com/John030581/bit_barter_frontend",
+      live: "https://bit-barter.online",
     },
     status: "Live",
-    year: "2022",
+    year: "2024",
   },
   {
     id: 5,
-    title: "Smart Contract Auditor",
-    category: "security",
-    description: "Automated security analysis tool for smart contracts",
+    title: "Decentral Exchange",
+    category: "defi",
+    description: "Advanced yield farming protocol with automated compounding and risk management",
     longDescription:
-      "An advanced static analysis tool that automatically detects common vulnerabilities in smart contracts, provides detailed reports, and suggests fixes. Includes integration with popular development frameworks.",
-    image: "/security-auditor-interface.png",
-    technologies: ["Python", "Solidity", "Slither", "Mythril", "React", "FastAPI"],
+      "A sophisticated DeFi protocol that maximizes yield through automated strategies, featuring multi-token farming, impermanent loss protection, and dynamic rebalancing. Built with security-first approach and gas optimization.",
+    image: "/dex.png",
+    technologies: ["Solidity", "Hardhat", "OpenZeppelin", "Chainlink", "React", "Web3.js"],
     metrics: {
-      contracts: "1,000+",
-      vulnerabilities: "5,000+",
-      users: "500+",
+      tvl: "$50M+",
+      users: "15,000+",
+      transactions: "500K+",
     },
     links: {
-      github: "https://github.com/oleh-lekh/smart-contract-auditor",
-      live: "https://auditor.security.tools",
+      github: "https://github.com/oleh-lekh/yieldmax-protocol",
+      live: "https://kencoin.vercel.app/swap",
     },
     status: "Live",
     year: "2023",
@@ -139,7 +139,7 @@ const projects = [
     description: "Play-to-earn gaming ecosystem with NFT rewards",
     longDescription:
       "A comprehensive GameFi platform featuring play-to-earn mechanics, NFT character progression, marketplace integration, and tokenized rewards. Includes staking mechanisms and governance features.",
-    image: "/gamefi-platform-screenshot.png",
+    image: "/nft-marketplace-interface.png",
     technologies: ["Solidity", "Unity", "React", "Node.js", "IPFS", "Polygon"],
     metrics: {
       players: "25,000+",
@@ -148,7 +148,7 @@ const projects = [
     },
     links: {
       github: "https://github.com/oleh-lekh/gamefi-platform",
-      live: "https://play.gamefi.world",
+      live: "https://decentraland.org/",
     },
     status: "Live",
     year: "2023",

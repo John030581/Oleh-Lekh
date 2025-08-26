@@ -29,7 +29,7 @@ export default function AboutPage() {
             About <span className="text-primary">Oleh Lekh</span>
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Passionate blockchain developer with 5+ years of experience building the future of decentralized
+            Passionate blockchain developer with 6+ years of experience building the future of decentralized
             applications
           </p>
         </div>
@@ -243,6 +243,7 @@ export default function AboutPage() {
                 <Badge variant="secondary">Uniswap</Badge>
                 <Badge variant="secondary">Compound</Badge>
                 <Badge variant="secondary">Aave</Badge>
+                <Badge variant="secondary">Fair launchpad</Badge>
               </div>
             </Card>
 
@@ -274,6 +275,7 @@ export default function AboutPage() {
               <div className="flex flex-wrap gap-2 mt-4 justify-center">
                 <Badge variant="secondary">ERC-721</Badge>
                 <Badge variant="secondary">ERC-1155</Badge>
+                <Badge variant="secondary">Solana</Badge>
                 <Badge variant="secondary">Marketplaces</Badge>
               </div>
             </Card>
@@ -305,6 +307,9 @@ export default function AboutPage() {
               </p>
               <div className="flex flex-wrap gap-2 mt-4 justify-center">
                 <Badge variant="secondary">Ethereum</Badge>
+                <Badge variant="secondary">Solana</Badge>
+                <Badge variant="secondary">Base</Badge>
+                <Badge variant="secondary">Polygon</Badge>
                 <Badge variant="secondary">BSC</Badge>
                 <Badge variant="secondary">Avalanche</Badge>
               </div>
@@ -321,6 +326,7 @@ export default function AboutPage() {
               </p>
               <div className="flex flex-wrap gap-2 mt-4 justify-center">
                 <Badge variant="secondary">MetaMask</Badge>
+                <Badge variant="secondary">Phantom</Badge>
                 <Badge variant="secondary">WalletConnect</Badge>
                 <Badge variant="secondary">IPFS</Badge>
               </div>

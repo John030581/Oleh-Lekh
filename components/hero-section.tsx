@@ -48,7 +48,7 @@ export function HeroSection() {
               <div className="text-sm text-muted-foreground">Projects</div>
             </div>
             <div className="text-center">
-              <div className="text-2xl font-bold text-primary">5+</div>
+              <div className="text-2xl font-bold text-primary">6+</div>
               <div className="text-sm text-muted-foreground">Years</div>
             </div>
             <div className="text-center">

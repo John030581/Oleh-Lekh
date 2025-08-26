@@ -17,7 +17,7 @@ export default function ResumePage() {
             Professional <span className="text-primary">Resume</span>
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-8">
-            5+ years of blockchain development experience with a proven track record of delivering secure, scalable Web3
+            6+ years of blockchain development experience with a proven track record of delivering secure, scalable Web3
             solutions
           </p>
 
@@ -56,10 +56,20 @@ export default function ResumePage() {
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground leading-relaxed">
-                Experienced Blockchain Developer with 5+ years of expertise in smart contract development, DeFi
-                protocols, and Web3 applications. Proven track record of delivering secure, scalable solutions for
-                startups and enterprise clients. Specialized in Solidity, Ethereum ecosystem, and cross-chain
-                development with a strong focus on security best practices and gas optimization.
+                Senior Blockchain Developer with 6+ years of
+                experience in designing and deploying smart
+                contracts, decentralized applications (dApps),
+                and blockchain protocols. Proven expertise in
+                Solidity, Rust, DeFi, NFT development, and Web3
+                integration, with a strong focus on security,
+                scalability, and gas optimization. Passionate
+                about building trustless systems, DAOs, and
+                cross-chain solutions, OpenAI APIs integration to
+                drive the future of decentralized technology.
+                Whether you're building on-chain tools or off-chain intelligence, I aim to transform your ideas
+                into powerful, user-ready products. I believe in
+                the Win-Win Law: your success is my success.
+                Let's build something extraordinary together!
               </p>
             </CardContent>
           </Card>
@@ -91,26 +101,29 @@ export default function ResumePage() {
                       <CardTitle className="text-xl">Senior Blockchain Developer</CardTitle>
                       <div className="flex items-center gap-2 text-sm text-muted-foreground">
                         <Calendar className="h-4 w-4" />
-                        2022 - Present
+                        2024 - Present
                       </div>
                     </div>
                     <div className="flex items-center gap-2 text-muted-foreground">
                       <Building className="h-4 w-4" />
-                      <span>DeFi Solutions Inc.</span>
+                      <span>Fiverr</span>
                       <MapPin className="h-4 w-4 ml-2" />
                       <span>Remote</span>
                     </div>
                   </CardHeader>
                   <CardContent>
                     <ul className="space-y-2 text-muted-foreground mb-4">
-                      <li>• Led development of a $50M+ TVL DeFi protocol with automated yield farming</li>
-                      <li>• Architected and deployed 15+ smart contracts with zero security incidents</li>
+                      <li>• Developed projects across Solana, Ethereum chains including
+                        DEXs, DeFi platforms, and launchpads.</li>
+                      <li>• Successfully launched a Pumpfun-like launchpad on Solana networks.</li>
                       <li>• Optimized gas costs by 40% through advanced Solidity techniques</li>
-                      <li>• Mentored junior developers and established security best practices</li>
+                      <li>• Developed various gaming applications such as raffles, betting, coin
+                        flips, spins, and lotteries</li>
                     </ul>
                     <div className="flex flex-wrap gap-2">
                       <Badge variant="secondary">Solidity</Badge>
-                      <Badge variant="secondary">DeFi</Badge>
+                      <Badge variant="secondary">Solana</Badge>
+                      <Badge variant="secondary">Rust</Badge>
                       <Badge variant="secondary">Hardhat</Badge>
                       <Badge variant="secondary">OpenZeppelin</Badge>
                       <Badge variant="secondary">Chainlink</Badge>
@@ -130,23 +143,23 @@ export default function ResumePage() {
                 <Card className="flex-1 hover:shadow-lg transition-all duration-300">
                   <CardHeader>
                     <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
-                      <CardTitle className="text-xl">Blockchain Developer</CardTitle>
+                      <CardTitle className="text-xl">Cryptocurrency and DeFi Specialist</CardTitle>
                       <div className="flex items-center gap-2 text-sm text-muted-foreground">
                         <Calendar className="h-4 w-4" />
-                        2020 - 2022
+                        2022 - 2024
                       </div>
                     </div>
                     <div className="flex items-center gap-2 text-muted-foreground">
                       <Building className="h-4 w-4" />
-                      <span>CryptoTech Startup</span>
+                      <span>JB Tech</span>
                       <MapPin className="h-4 w-4 ml-2" />
-                      <span>San Francisco, CA</span>
+                      <span>Kyiv, UA</span>
                     </div>
                   </CardHeader>
                   <CardContent>
                     <ul className="space-y-2 text-muted-foreground mb-4">
                       <li>• Developed NFT marketplace with 10,000+ active users</li>
-                      <li>• Built cross-chain bridge supporting Ethereum and Polygon</li>
+                      <li>• Built cross-chain bridge supporting Ethereum and Solana</li>
                       <li>• Implemented automated testing suite with 95% code coverage</li>
                       <li>• Collaborated with frontend team on Web3 wallet integration</li>
                     </ul>
@@ -155,6 +168,8 @@ export default function ResumePage() {
                       <Badge variant="secondary">Web3.js</Badge>
                       <Badge variant="secondary">React</Badge>
                       <Badge variant="secondary">IPFS</Badge>
+                      <Badge variant="secondary">Layerzero</Badge>
+                      <Badge variant="secondary">Phantom</Badge>
                       <Badge variant="secondary">MetaMask</Badge>
                     </div>
                   </CardContent>
@@ -175,14 +190,14 @@ export default function ResumePage() {
                       <CardTitle className="text-xl">Full Stack Developer</CardTitle>
                       <div className="flex items-center gap-2 text-sm text-muted-foreground">
                         <Calendar className="h-4 w-4" />
-                        2019 - 2020
+                        2020 - 2022
                       </div>
                     </div>
                     <div className="flex items-center gap-2 text-muted-foreground">
                       <Building className="h-4 w-4" />
-                      <span>Tech Solutions Ltd.</span>
+                      <span>Freelancer</span>
                       <MapPin className="h-4 w-4 ml-2" />
-                      <span>New York, NY</span>
+                      <span>Remote</span>
                     </div>
                   </CardHeader>
                   <CardContent>
@@ -196,7 +211,10 @@ export default function ResumePage() {
                       <Badge variant="secondary">JavaScript</Badge>
                       <Badge variant="secondary">Node.js</Badge>
                       <Badge variant="secondary">React</Badge>
+                      <Badge variant="secondary">Rust</Badge>
+                      <Badge variant="secondary">MongoDB</Badge>
                       <Badge variant="secondary">PostgreSQL</Badge>
+                      <Badge variant="secondary">Docker</Badge>
                       <Badge variant="secondary">AWS</Badge>
                     </div>
                   </CardContent>
@@ -221,9 +239,9 @@ export default function ResumePage() {
               </CardHeader>
               <CardContent className="space-y-6">
                 <div>
-                  <h3 className="font-semibold text-lg">Bachelor of Science in Computer Science</h3>
-                  <p className="text-muted-foreground">University of Technology</p>
-                  <p className="text-sm text-muted-foreground">2015 - 2019 | GPA: 3.8/4.0</p>
+                  <h3 className="font-semibold text-lg">Bachelor of Science in Computer Application</h3>
+                  <p className="text-muted-foreground">Mariupol University</p>
+                  <p className="text-sm text-muted-foreground">2015 - 2018</p>
                   <p className="text-sm mt-2">
                     Specialized in algorithms, data structures, and software engineering. Thesis on "Blockchain
                     Applications in Supply Chain Management"
@@ -265,12 +283,12 @@ export default function ResumePage() {
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
                     <div>
-                      <h4 className="font-medium">Smart Contract Security Auditor</h4>
-                      <p className="text-sm text-muted-foreground">ConsenSys Academy • 2022</p>
+                      <h4 className="font-medium">Certified Solana Developer</h4>
+                      <p className="text-sm text-muted-foreground">ConsenSys Academy • 2023</p>
                     </div>
                   </div>
 
-                  <div className="flex items-start gap-3">
+                  {/* <div className="flex items-start gap-3">
                     <div className="w-2 h-2 bg-chart-1 rounded-full mt-2"></div>
                     <div>
                       <h4 className="font-medium">DeFi Developer Certification</h4>
@@ -284,7 +302,7 @@ export default function ResumePage() {
                       <h4 className="font-medium">AWS Solutions Architect</h4>
                       <p className="text-sm text-muted-foreground">Amazon Web Services • 2020</p>
                     </div>
-                  </div>
+                  </div> */}
                 </div>
               </CardContent>
             </Card>
@@ -306,6 +324,7 @@ export default function ResumePage() {
                   <div className="space-y-2">
                     <div className="flex flex-wrap gap-1">
                       <Badge variant="secondary">Solidity</Badge>
+                      <Badge variant="secondary">Rust</Badge>
                       <Badge variant="secondary">Web3.js</Badge>
                       <Badge variant="secondary">Ethers.js</Badge>
                       <Badge variant="secondary">Hardhat</Badge>
